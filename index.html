@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PAPACKS Fiber Box · Entwurf B2B-Shop</title>
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="description" content="Entwurf: B2B-Shop für die PAPACKS Fiber Box. Kartonsets, Palettenware, Muster.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..700,0&family=Inter:wght@400..700&display=swap">
+<link rel="stylesheet" href="shop.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-arrow" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 18 18"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-x" viewBox="0 0 18 18"><path d="M4.5 4.5l9 9M13.5 4.5l-9 9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-cart" viewBox="0 0 20 20"><path d="M2 3h2.4l2 10h8.8l1.8-7H6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="8" cy="16.5" r="1.2" fill="currentColor"/><circle cx="14.5" cy="16.5" r="1.2" fill="currentColor"/></symbol>
+    <symbol id="i-user" viewBox="0 0 20 20"><circle cx="10" cy="7" r="3.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3.5 17c.8-3.2 3.4-5 6.5-5s5.7 1.8 6.5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 20 20"><path d="M3 6h14M3 10h14M3 14h14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+    <symbol id="i-doc" viewBox="0 0 18 18"><path d="M5 2.5h5.5L14 6v9.5H5z M10.5 2.5V6H14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+    <symbol id="i-left" viewBox="0 0 16 16"><path d="M10 3L5 8l5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-right" viewBox="0 0 16 16"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </defs>
+</svg>
+
+<div class="util"><div class="wrap">
+  <span>Nur für gewerbliche Abnehmer · Preise netto zzgl. MwSt.</span>
+  <span class="sep"><span class="hide-s">Bestellungen und Fragen:</span> <a href="tel:+4922130200147">+49 221 30200147</a> <a class="hide-s" href="mailto:box@papacks.com">box@papacks.com</a></span>
+</div></div>
+
+<header class="head"><div class="wrap">
+  <button class="iconbtn menu-toggle" id="menuToggle" aria-label="Menü öffnen" aria-expanded="false"><svg width="20" height="20"><use href="#i-menu"/></svg></button>
+  <a class="logo" href="#start" aria-label="PAPACKS Fiber Box Shop, Startseite"><img src="img/papacks-logo.svg" alt="PAPACKS" width="164" height="30"></a>
+  <nav class="nav" id="nav" aria-label="Hauptnavigation">
+    <a href="#bestellen" data-nav="bestellen">Fiber Box</a>
+    <a href="#vergleich" data-nav="vergleich">Vergleich</a>
+    <a href="#muster" data-nav="muster">Muster</a>
+    <a href="#nachweise" data-nav="nachweise">Nachweise</a>
+    <a href="#konto" data-nav="konto">Nachbestellen</a>
+  </nav>
+  <div class="head-tools">
+    <div class="zone"><label for="zoneSel">Lieferland</label>
+      <select id="zoneSel" aria-label="Lieferland"></select></div>
+    <a class="iconbtn" href="#konto" aria-label="Firmenkonto"><svg width="20" height="20"><use href="#i-user"/></svg></a>
+    <a class="cartbtn" href="#warenkorb" id="cartBtn" aria-label="Warenkorb"><svg width="20" height="20"><use href="#i-cart"/></svg><span class="amt num" id="cartAmt">0,00 €</span><span class="count num" id="cartCount">0</span></a>
+  </div>
+</div></header>
+
+<main id="main">
+
+<!-- ============ START ============ -->
+<div data-view="start">
+<section class="hero2 dark">
+  <img class="hero2-bg" src="img/vis-hero.jpg" alt="Fiber Boxen mit Frischfisch auf Eis auf einem Edelstahltisch" width="2200" height="1244">
+  <div class="wrap hero2-in">
+    <h1>Frischfisch auf Eis. <em>In Faserguss</em> statt Styropor.</h1>
+    <p class="lead">Die Fiber Box trägt Fisch und Eis mindestens 10 Tage durch die Kühlkette<sup>1</sup> und geht beim Empfänger ins Altpapier. Für durchgehend gekühlte Touren bei 0–2 °C: Die Box selbst isoliert nicht.</p>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="#bestellen">Preise ansehen und bestellen <svg width="16" height="16"><use href="#i-arrow"/></svg></a>
+      <a class="btn btn-line" href="#muster">Muster kostenlos testen</a>
+    </div>
+    <dl class="hero2-facts">
+      <div><dt>40,58 €</dt><dd>Kartonset mit 12 Boxen Medium. Ab Palette 1,79 € je Box</dd></div>
+      <div><dt>5 Werktage</dt><dd>Versand ab Lager, in der Regel</dd></div>
+      <div><dt>14 Tage netto</dt><dd>auf Rechnung in Deutschland<sup>7</sup></dd></div>
+    </dl>
+  </div>
+  <span class="vis">Visualisierung</span>
+</section>
+<div class="proof"><div class="wrap"><ul>
+  <li><svg width="18" height="18"><use href="#i-check"/></svg><span><b>Seafood Star 2027</b> · FischMagazin</span></li>
+  <li><svg width="18" height="18"><use href="#i-check"/></svg><span><b>WorldStar Award 2026</b></span></li>
+  <li><svg width="18" height="18"><use href="#i-check"/></svg><span><b>Deutscher Verpackungspreis 2025</b></span></li>
+  <li><svg width="18" height="18"><use href="#i-check"/></svg><span><b>Dieline Award 2026</b></span></li>
+  <li><svg width="18" height="18"><use href="#i-check"/></svg><span><b>BRCGS Grade A</b> · ISO 9001</span></li>
+</ul></div></div>
+
+<section class="band">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Drei Gründe für den Umstieg von Styropor</h2>
+      <p class="lead muted">Jede Zahl stammt aus einem Prüfbericht oder aus dem internen Praxistest im Kundenbetrieb.</p>
+    </div>
+    <div class="reasons">
+      <article class="reason">
+        <figure><img src="img/fiber-box-theke-1536x1022.jpg" alt="Fiber Boxen mit Fisch auf Eis an einer Fischtheke" loading="lazy"><figcaption><b class="num">10 Tage</b><span>in Form, mit Fisch und Eis</span></figcaption></figure>
+        <h3>Trägt durch die ganze Kühlkette</h3>
+        <p>Bei 0–2 °C und 90–95 % Luftfeuchte blieb die Box im Praxistest mindestens 10 Tage stabil, mehrfach umpalettiert und per LKW gefahren.<sup>1</sup> Die unterste Box trug 48 kg.<sup>6</sup></p>
+      </article>
+      <article class="reason">
+        <figure><img src="img/vis-altpapier.jpg" alt="Ein Koch legt leere Fiber Boxen in einen Altpapiercontainer" loading="lazy"><figcaption><b class="num">85 %</b><span>Faserstoff zurückgewinnbar</span></figcaption><span class="vis">Visualisierung</span></figure>
+        <h3>Geht beim Empfänger ins Altpapier</h3>
+        <p>Ihr Kunde braucht keine eigene Styroporsammlung. Leer, sauber und ohne Klebeband oder Etikett kommt die Box ins Altpapier. Geprüft von cyclos-HTP.<sup>2</sup></p>
+      </article>
+      <article class="reason">
+        <figure><img src="img/fiber-box-genestet-geliefert.jpg" alt="Paletten mit ineinandergesteckten leeren Fiber Boxen" loading="lazy"><figcaption><b class="num">240</b><span>Unterteile auf einer Palette</span></figcaption></figure>
+        <h3>Braucht leer kaum Lagerplatz</h3>
+        <p>Die Unterteile stecken ineinander. Ein LKW bringt 5.760 Boxen Medium mit Deckel.<sup>4</sup> Unbenutzt lagern sie trocken 12 Monate.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band steel" id="vergleich">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Fiber Box oder Styroporkiste?</h2>
+      <p class="lead muted">Der Vergleich in fünf Punkten. Auch der Punkt, in dem Styropor vorn liegt.</p>
+    </div>
+    <div class="cmp">
+      <figure class="cmp-img"><img src="img/vis-vergleich.jpg" alt="Links eine Styroporkiste, rechts die Fiber Box, beide mit Fisch auf Eis" loading="lazy">
+        <figcaption><span>Styropor (EPS)</span><span>Fiber Box</span></figcaption><span class="vis">Visualisierung</span></figure>
+      <div class="table-x"><table class="cmp-t">
+        <thead><tr><th></th><th>Styroporkiste</th><th class="us">Fiber Box</th></tr></thead>
+        <tbody>
+          <tr><th>Entsorgung beim Empfänger</th><td>sperriger Kunststoffabfall, eigene Erfassung<sup>8</sup></td><td class="us"><b>Altpapier</b>, Fraktion PAP 21, wenn leer, sauber und ohne Klebeband<sup>2</sup></td></tr>
+          <tr><th>Leer im Lager</th><td>in der Regel nicht ineinander stapelbar</td><td class="us"><b>240 Unterteile je Palette</b>, ineinandergesteckt<sup>4</sup></td></tr>
+          <tr><th>EU-Verpackungsverordnung ab 2030</th><td>Kunststoff: fällt unter die Mehrwegvorgaben für Transportverpackungen<sup>5</sup></td><td class="us"><b>Ausnahme</b> für Pappe und Karton vorgesehen. Die Einordnung von Faserguss ist noch nicht verbindlich geklärt<sup>5</sup></td></tr>
+          <tr><th>Preis, 11 Liter mit Deckel</th><td>rund 2,07 € im Onlinehandel, zzgl. Versand<sup>8</sup></td><td class="us"><b>2,13 bis 3,38 €</b> im Kartonset, <b>1,79 €</b> ab einer Palette, jeweils zzgl. Versand</td></tr>
+          <tr class="honest"><th>Isolierung</th><td><b>isoliert selbst</b></td><td class="us">keine. Die Kühlung kommt aus Eis und Kühlkette.</td></tr>
+        </tbody></table></div>
+    </div>
+    <p class="small muted" style="margin-top:16px;max-width:80ch">Für ungekühlten Versand, etwa per Paket an Endkunden, ist die Fiber Box nicht gemacht. In der durchgehenden Kühlkette bei 0–2 °C ersetzt sie die Styroporkiste. Keine Rechtsberatung.</p>
+  </div>
+</section>
+
+<section class="band dark refband">
+  <div class="wrap refq">
+    <figure><img src="img/fiber-box-verschliessen.jpg" alt="Mit Klebeband verschlossene Fiber Boxen im Betrieb eines Fischgroßhändlers" loading="lazy"></figure>
+    <div>
+      <h2>Mit dem Fischgroßhandel entwickelt, im Kundenbetrieb getestet</h2>
+      <blockquote>„Die Anforderungen der Fischindustrie waren der Kracher: Eis innen, Eis außen und sehr hohe Luftfeuchtigkeit in der Kühlkette.“<footer>Tahsin Dag, Gründer und CEO von PAPACKS, auf dem Fischwirtschafts-Gipfel 2026</footer></blockquote>
+      <p>Entwickelt mit Transgourmet Seafood in Bremerhaven, dem ersten Anwender im Fischbereich.<sup>9</sup> Im Praxistest lief die Verpackungslinie unverändert weiter.</p>
+    </div>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap">
+    <div class="sec-head"><h2>So läuft sie im Tagesgeschäft</h2>
+      <p class="lead muted">Fünf Stationen beim Fischgroßhändler, von der Anlieferung bis zum Versand an den Kunden.</p></div>
+    <div class="scroll-ctl"><button id="scPrev" aria-label="Zurück"><svg width="16" height="16"><use href="#i-left"/></svg></button><button id="scNext" aria-label="Weiter"><svg width="16" height="16"><use href="#i-right"/></svg></button></div>
+    <div class="scroller" id="scroller" tabindex="0" aria-label="Ablauf in fünf Bildern">
+      <figure><img src="img/fiber-box-genestet-geliefert.jpg" alt="Paletten mit ineinandergesteckten leeren Fiber Boxen" loading="lazy"><figcaption><b>Anliefern und lagern</b>Leer ineinandergesteckt: 240 Unterteile Medium je Palette.</figcaption></figure>
+      <figure><img src="img/fiber-box-ware.jpg" alt="Rotbarschfilets auf Saugeinlage in einer Fiber Box" loading="lazy"><figcaption><b>Befüllen</b>Ware ins Unterteil. Eine optionale Saugeinlage bindet das Schmelzwasser.</figcaption></figure>
+      <figure><img src="img/fiber-box-rollenbahn.jpg" alt="Fiber Boxen mit Frischfisch auf der Rollenbahn" loading="lazy"><figcaption><b>Im laufenden Betrieb</b>Über die vorhandene Förderstrecke, mehrfach umpalettiert, per Hubwagen bewegt.</figcaption></figure>
+      <figure><img src="img/fiber-box-verschliessen.jpg" alt="Mit Klebeband verschlossene, gestapelte Fiber Boxen" loading="lazy"><figcaption><b>Verschließen</b>Deckel auflegen, Klebeband oder Umreifungsband.</figcaption></figure>
+      <figure><img src="img/fiber-box-versand.jpg" alt="Palettierte Fiber Boxen, bereit zum Versand" loading="lazy"><figcaption><b>Versand an den Kunden</b>Palettiert und mit Banderole gesichert zum Empfänger.</figcaption></figure>
+      <figure><img src="img/fiber-box-stapler-1536x864.jpg" alt="Gestapelte Fiber Boxen auf Paletten im Kühllager" loading="lazy"><figcaption><b>Im Kühllager</b>Gestapelt auf der Palette, bereit für den Stapler.</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="band steel">
+  <div class="wrap">
+    <div class="sec-head"><h2>Passt die Fiber Box zu Ihrer Kette?</h2>
+      <p class="lead muted">Die Box trägt und schützt. Kühlen muss Ihre Kette. Das sagen wir vor dem Kauf.</p></div>
+    <div class="fit">
+      <div class="yes"><figure class="fit-img"><img src="img/fiber-box-eis.jpg" alt="Fiber Box mit Eis in der Kühlkette" loading="lazy"></figure><h3>Sie passt, wenn</h3><ul>
+        <li><svg width="18" height="18"><use href="#i-check"/></svg><span>Ihre Ware auf Eis in durchgehender Kühlkette bei 0–2 °C läuft</span></li>
+        <li><svg width="18" height="18"><use href="#i-check"/></svg><span>Sie Frischfisch oder Meeresfrüchte zu 5 kg oder 10 kg je Kiste packen</span></li>
+        <li><svg width="18" height="18"><use href="#i-check"/></svg><span>Ihre Empfänger Einwegkisten heute als Restmüll oder Styropor entsorgen</span></li>
+        <li><svg width="18" height="18"><use href="#i-check"/></svg><span>Sie für 2030 eine Transportkiste aus der Papierfraktion suchen<sup>5</sup></span></li>
+      </ul></div>
+      <div class="no"><figure class="fit-img"><img src="img/vis-paket.jpg" alt="Paket in der Sonne vor einer Haustür" loading="lazy"><span class="vis">Visualisierung</span></figure><h3>Sie passt nicht, wenn</h3><ul>
+        <li><svg width="18" height="18"><use href="#i-x"/></svg><span>Sie ungekühlt versenden. Die Box kühlt und isoliert nicht aus sich heraus.</span></li>
+        <li><svg width="18" height="18"><use href="#i-x"/></svg><span>die Kiste selbst die Temperatur halten muss, etwa im Paketversand an Endkunden</span></li>
+        <li><svg width="18" height="18"><use href="#i-x"/></svg><span>Sie ein eigenes Format brauchen: dann <a href="#muster">sprechen Sie uns an</a> (Trockenkiste, Nasskiste, Lochkiste)</span></li>
+      </ul>
+      <p class="small muted" style="margin-top:20px">Unsicher? Im Pilot läuft eine Palette durch Ihren ganzen Prozess, mit festen Prüfpunkten.</p></div>
+    </div>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Vom ersten Muster bis zum vollen LKW: die Warenpreise stehen offen auf der Seite</h2>
+      <p class="lead muted">Je größer die Einheit, desto niedriger der Preis je Box. Alle Preise netto ab Werk Arnstadt, zuzüglich Versand oder Fracht. Preisliste Rev. 02 mit Preisvorbehalt für Energie und Rohstoffe.</p>
+    </div>
+    <div class="ladder">
+      <div class="rung">
+        <figure class="rung-img"><img src="img/fiber-box-groessen.jpg" alt="Musterpaket: je eine Fiber Box Large und Medium" loading="lazy"></figure>
+        <span class="qty">2 Boxen · Medium und Large</span>
+        <div class="price num">0 €</div>
+        <div class="bar"><i style="width:4%"></i></div>
+        <p>Muster mit Deckel, kostenlos innerhalb der EU. Zum Anfassen, Befüllen, Stapeln.</p>
+        <a class="link" href="#muster">Muster anfordern <svg width="14" height="14"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="rung">
+        <figure class="rung-img"><img src="img/vis-kartonset.jpg" alt="Kartonset: Boxen und Deckel im Karton" loading="lazy"><span class="vis">Visualisierung</span></figure>
+        <span class="qty">ab 1 Kartonset · 12 Medium oder 6 Large</span>
+        <div class="price num">ab 2,13 € <small>je Box Medium</small></div>
+        <div class="bar"><i style="width:22%"></i></div>
+        <p>Komplettboxen im Folienbeutel, fertig im Karton. Per Paket oder Palette. Vier Preisstufen nach Menge.</p>
+        <a class="link" href="#bestellen">Kartonsets bestellen <svg width="14" height="14"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="rung best">
+        <figure class="rung-img"><img src="img/fiber-box-genestet-geliefert.jpg" alt="Palettenware: Unterteile ineinandergesteckt auf Paletten" loading="lazy"></figure>
+        <span class="qty">ab 240 Medium oder 120 Large</span>
+        <div class="price num">1,79 € <small>je Box Medium</small></div>
+        <div class="bar"><i style="width:55%"></i></div>
+        <p>Lose Palettenware, leer ineinandergesteckt. Large 3,85 € je Box. Fester Stückpreis ab der ersten Palette.</p>
+        <a class="link" href="#bestellen" data-preset="pal" data-qty="1">Palette anfragen <svg width="14" height="14"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="rung">
+        <figure class="rung-img"><img src="img/fiber-box-stapler-1536x864.jpg" alt="Stapler mit Fiber Boxen bei der Verladung" loading="lazy"></figure>
+        <span class="qty">5.760 Medium oder 2.880 Large</span>
+        <div class="price num">1,79 € <small>+ Fracht ab 0,17 € je Box</small></div>
+        <div class="bar"><i style="width:100%"></i></div>
+        <p>Voller LKW mit 32 Paletten. Fracht nach Hamburg 980 €, nach Bremerhaven 1.050 €.<sup>4</sup></p>
+        <a class="link" href="#bestellen" data-preset="pal" data-qty="24">LKW anfragen <svg width="14" height="14"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+    <p class="small muted ladder-note">Komplettbox = Unterteil + Deckel. Kunststoffpalette im Euro-Format ist im Preis enthalten.</p>
+  </div>
+</section>
+<section class="band steel">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Wie viele Boxen brauchen Sie?</h2>
+      <p class="lead muted">Tragen Sie Ihre Wochenmenge ein. Der Rechner nennt Stückzahl, passende Einheit und den Preis je Box.</p>
+    </div>
+    <div class="panel" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;align-items:end">
+      <div class="field"><label for="calcKg">Frischfisch pro Woche (kg)</label><input id="calcKg" type="number" inputmode="numeric" min="0" step="10" value="600"></div>
+      <div class="field"><label for="calcFmt">Format</label>
+        <select id="calcFmt"><option value="m">Medium · rund 5 kg Fisch, dazu Eis</option><option value="l">Large · rund 10 kg Fisch, dazu Eis</option></select></div>
+      <div class="field"><label for="calcWeeks">Vorrat für</label>
+        <select id="calcWeeks"><option value="1">1 Woche</option><option value="2" selected>2 Wochen</option><option value="4">4 Wochen</option><option value="8">8 Wochen</option></select></div>
+      <div style="grid-column:1/-1;display:flex;gap:16px 32px;flex-wrap:wrap;align-items:center;justify-content:space-between;border-top:1px solid var(--border);padding-top:20px">
+        <div>
+          <p class="small muted" id="calcLine1">…</p>
+          <p style="font:600 22px/1.3 var(--display);color:var(--carbon);margin-top:4px" id="calcLine2">…</p>
+          <div id="calcViz"></div>
+        </div>
+        <button class="btn btn-dark" id="calcApply">Zum Warenkorb hinzufügen <svg width="16" height="16"><use href="#i-arrow"/></svg></button>
+      </div>
+    </div>
+    <p class="tiny muted" style="margin-top:12px">Rechnung mit der Füllreferenz aus dem Datenblatt (5 kg bzw. 10 kg Fisch je Box). Unbenutzt ist die Box 12 Monate trocken lagerfähig.</p>
+  </div>
+</section>
+<section class="band dark">
+  <div class="wrap ppwr">
+    <div>
+      <h2>Ab 2030 ändern sich die Regeln für Transportkisten in der EU</h2>
+      <p class="lead" style="margin-top:16px">Die EU-Verpackungsverordnung (PPWR) gilt seit dem 12.08.2026, die Pflichten greifen stufenweise.<sup>5</sup> Die Fiber Box ist der Fraktion Papier/Pappe/Karton zugeordnet (PAP 21).<sup>2</sup></p>
+      <ul class="timeline">
+        <li><b class="num">2026</b><span>Die PPWR gilt seit dem 12.08.2026. Die einzelnen Pflichten greifen stufenweise.</span></li>
+        <li><b class="num">2030</b><span>Grundsätzlich muss jede Verpackung recyclingfähig sein. Mehrwegpflicht für Transportverpackungen zwischen Betrieben im selben Mitgliedstaat, mit Ausnahmen.</span></li>
+        <li><b class="num">2038</b><span>Es gelten die strengsten Recyclingklassen.</span></li>
+        <li><b class="num">2040</b><span>Grenzüberschreitend: Mehrwegquote Ziel 70 % (ab 2030: 40 %). Die Pappe-Ausnahme gilt auch hier.</span></li>
+      </ul>
+    </div>
+    <div>
+      <blockquote>„Die in den Absätzen 1, 2 und 3 festgelegten Verpflichtungen gelten nicht für Transportverpackungen oder Verkaufsverpackungen, […] d) in Form von <mark>Kisten aus Pappe oder Karton</mark>.“
+        <footer>Artikel 29 Absatz 4 · Verordnung (EU) 2025/40</footer></blockquote>
+      <p class="small" style="margin-top:16px;color:var(--on-dark-muted)">Eine pauschale Konformitätszusage geben wir nicht. Keine Rechtsberatung. Die konkrete Staffelung legen die delegierten Rechtsakte fest.</p>
+      <p style="margin-top:20px"><a class="btn btn-line btn-sm" href="#nachweise">PPWR-Erklärung und Nachweise</a></p>
+    </div>
+  </div>
+</section>
+<section class="band" id="nachweise">
+  <div class="wrap">
+    <div class="sec-head"><h2>Nachweise zum Weiterleiten</h2>
+      <p class="lead muted">Für Ihre Qualitätssicherung und Ihre Lieferantenfreigabe. Im Live-Shop als PDF ohne Anmeldung. Im Prototyp noch nicht verlinkt.</p></div>
+    <div class="faq-grid">
+      <div class="docs" style="grid-template-columns:1fr;gap:20px">
+        <figure><img src="img/seafood-star-2027-urkunde-saal-3x2-1-1024x683.jpg" alt="Urkunde Seafood Star 2027 für PAPACKS" loading="lazy"><figcaption><b>Seafood Star 2027</b>FischMagazin, für die Entwicklung der Fiber Box</figcaption></figure>
+        <figure><img src="img/werk-arnstadt-1024x683.webp" alt="Luftbild des Werks in Arnstadt" loading="lazy"><figcaption><b>Hergestellt in Arnstadt, Thüringen</b>Fünf Fasergusslinien, BRCGS Packaging Materials Grade A</figcaption></figure>
+      </div>
+      <ul class="doclist">
+        <li><span>Produktdatenblatt Fiber Box Medium</span><span class="tag">PDF · Rev. 6</span></li>
+        <li><span>Produktdatenblatt Fiber Box Large</span><span class="tag">PDF · Rev. 6</span></li>
+        <li><span>Lebensmittelkontakt: Prüfbericht AR-26-JR-004078</span><span class="tag">PDF</span></li>
+        <li><span>Recyclingfähigkeit: cyclos-HTP Nr. 2782-2026-005174</span><span class="tag">PDF</span></li>
+        <li><span>PPWR-Erklärung</span><span class="tag">PDF</span></li>
+        <li><span>BRCGS Packaging Materials, Issue 7, Grade A</span><span class="tag">PDF</span></li>
+        <li><span>ISO 9001:2015, TÜV Rheinland, Reg.-Nr. 01 100 2100194</span><span class="tag">PDF</span></li>
+        <li><span>FSC® Chain of Custody, Lizenz FSC-C125098</span><span class="tag">PDF</span></li>
+        <li><span>Lagerbedingungen</span><span class="tag">PDF</span></li>
+        <li><span>Broschüre und Preisliste Fiber Box</span><span class="tag">PDF · Okt./Nov. 2026</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section class="band sampleband">
+  <div class="wrap">
+    <div class="sample">
+      <img src="img/fiber-box-groessen.jpg" alt="Fiber Box Large und Medium mit Deckel" loading="lazy">
+      <div><h2>Erst testen, dann bestellen</h2>
+        <p>Je eine Fiber Box Medium und Large mit Deckel, kostenlos innerhalb der EU. Befüllen Sie sie mit Ihrer Ware und Ihrem Eis.</p></div>
+      <a class="btn btn-dark" href="#muster">Muster anfordern <svg width="16" height="16"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+<section class="band steel">
+  <div class="wrap faq-grid">
+    <div><h2>Häufige Fragen</h2>
+      <p class="muted" style="margin-top:14px">Nicht dabei? <a href="tel:+4922130200147">+49 221 30200147</a> oder <a href="mailto:box@papacks.com">box@papacks.com</a>. Antwort werktags innerhalb von 48 Stunden.</p></div>
+    <div>
+      <details class="faq" open><summary>Kühlt die Fiber Box?</summary><p>Nein. Die Box kühlt und isoliert nicht aus sich heraus. Die Kühlung kommt aus dem mitgeführten Eis und der aktiven Kühlumgebung. Die Box trägt und schützt die Ware in dieser Umgebung. Für ungekühlten Versand ist sie nicht ausgelegt.</p></details>
+      <details class="faq"><summary>Was ist ein Kartonset?</summary><p>Komplettboxen (Unterteil und Deckel) im Folienbeutel, fertig im Karton 61 × 42 × 63 cm. Kartonset Medium: 12 Boxen, rund 9,5 kg. Kartonset Large: 6 Boxen, rund 10 kg. Sechs Kartonsets passen auf eine Palette.</p></details>
+      <details class="faq"><summary>Wie funktioniert die Preisstaffel?</summary><p>Die Stufe richtet sich nach allen Kartonsets eines Auftrags, Medium und Large zusammen: 1–4, 5–9, 10–191 und ab 192 Kartonsets. Palettenware hat einen festen Stückpreis ab der ersten Palette.</p></details>
+      <details class="faq"><summary>Wie schnell wird geliefert?</summary><p>Ab Lager, Versand in der Regel innerhalb von 5 Werktagen. Bei großen Mengen nennt die Auftragsbestätigung den Termin. Abholung ab Werk Arnstadt ist Montag bis Freitag 7–14 Uhr nach Termin möglich.</p></details>
+      <details class="faq"><summary>Wie kann ich zahlen?</summary><p>In Deutschland auf Rechnung mit 14 Tagen netto nach Bonitätsprüfung. Außerhalb Deutschlands per Vorkasse. Für Rahmenverträge und Dauerlieferungen vereinbaren wir die Konditionen im Gespräch.</p></details>
+      <details class="faq"><summary>Was muss ich in Deutschland beachten?</summary><p>Wer die Box in Deutschland befüllt und erstmals in Verkehr bringt, registriert sich vorher im Verpackungsregister LUCID (Materialart Papier/Pappe/Karton). Allgemeiner Hinweis, keine Rechtsberatung.</p></details>
+      <details class="faq"><summary>Liefern Sie in die USA?</summary><p>Nordamerika beliefert unser Lizenzpartner RENW. Bestellungen aus den USA laufen über dessen Shop.</p></details>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- ============ BESTELLEN ============ -->
+<div data-view="bestellen" hidden>
+<div class="wrap">
+  <nav class="crumbs" aria-label="Brotkrumen"><a href="#start">Start</a><span>/</span><span>Fiber Box</span></nav>
+  <div class="pdp2">
+    <div class="gal2">
+      <div class="main"><img id="galMain" src="img/vis-lachs.jpg" alt="Fiber Box Medium mit Lachsfilets auf Eis" width="1500" height="1120"><span class="vis" id="galVis">Visualisierung</span></div>
+      <div class="thumbs" id="galThumbs"></div>
+    </div>
+    <aside class="buy" id="buy" aria-label="Fiber Box bestellen">
+      <span class="status">Ab Lager · Versand in der Regel in 5 Werktagen</span>
+      <h1>Fiber Box</h1>
+      <p class="buy-lead">Die Transportbox für Frischfisch und Meeresfrüchte auf Eis. Aus Faserguss statt Styropor, immer mit Deckel.</p>
+      <ul class="buy-pts">
+        <li><svg width="18" height="18"><use href="#i-check"/></svg><span>Hält mit Fisch und Eis mindestens 10 Tage bei 0–2 °C<sup>1</sup></span></li>
+        <li><svg width="18" height="18"><use href="#i-check"/></svg><span>Geht beim Empfänger ins Altpapier<sup>2</sup></span></li>
+        <li><svg width="18" height="18"><use href="#i-check"/></svg><span>Für Lebensmittelkontakt geprüft<sup>3</sup></span></li>
+      </ul>
+      <div class="cfg">
+        <div class="cfg-step"><span class="cfg-l">1. Format</span><div class="seg" id="cfgFmt" role="radiogroup" aria-label="Format"></div></div>
+        <div class="cfg-step"><span class="cfg-l">2. Liefereinheit</span><div class="seg" id="cfgUnit" role="radiogroup" aria-label="Liefereinheit"></div></div>
+        <div class="cfg-step"><span class="cfg-l">3. Menge</span><div class="cfg-qty" id="cfgQty"></div><div id="cfgTiers"></div></div>
+      </div>
+      <div class="pricebox" id="cfgPrice" aria-live="polite"></div>
+      <button class="btn btn-primary btn-block" id="cfgAdd" type="button">In den Warenkorb</button>
+      <p class="small muted" id="cfgNote" style="margin:-6px 0 0;text-align:center"></p>
+      <div id="cfgCart"></div>
+      <div class="order-links"><a class="link" href="#muster">Erst kostenlos testen</a><a class="link" href="#schnell">Mehrere Artikel auf einmal</a></div>
+      <ul class="assure">
+        <li><svg width="18" height="18"><use href="#i-check"/></svg><span>Rechnung mit 14 Tagen netto in Deutschland, nach Bonitätsprüfung</span></li>
+        <li><svg width="18" height="18"><use href="#i-check"/></svg><span>Nur für Unternehmen, Preise netto ab Werk Arnstadt</span></li>
+        <li><svg width="18" height="18"><use href="#i-check"/></svg><span>Fragen zur Bestellung: <a href="tel:+4922130200147">+49 221 30200147</a></span></li>
+      </ul>
+    </aside>
+  </div>
+</div>
+
+<section class="band dark kpiband">
+  <div class="wrap kpis">
+    <div class="kpi"><b class="num">10 Tage</b><span>in Form, voll mit Fisch und Eis bei 0–2 °C<sup>1</sup></span></div>
+    <div class="kpi"><b class="num">48 kg</b><span>Auflast auf der untersten Box, Stapel aus befüllten Boxen Medium<sup>6</sup></span></div>
+    <div class="kpi"><b class="num">85 %</b><span>des Faserstoffs lassen sich zurückgewinnen<sup>2</sup></span></div>
+    <div class="kpi"><b class="num">5.760</b><span>Boxen Medium mit Deckel je LKW<sup>4</sup></span></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="sec-head"><h2>Welches Format für welche Ware?</h2>
+      <p class="lead muted">Beide Formate passen ins Modulraster 400 × 300 und 600 × 400 mm: zwei Medium stehen auf einer Large.</p></div>
+    <div class="uses">
+      <article class="use"><figure><img src="img/vis-lachs.jpg" alt="Fiber Box Medium mit Lachsfilets auf Eis" loading="lazy"><span class="vis">Visualisierung</span></figure>
+        <h3>Filets und Portionsware</h3><p>Medium, ca. 11 Liter. Füllreferenz rund 5 kg Fisch, dazu Eis. Außen ca. 395 × 295 × 175 mm.</p>
+        <button class="link" type="button" data-pick="m">Medium wählen <svg width="14" height="14"><use href="#i-arrow"/></svg></button></article>
+      <article class="use"><figure><img src="img/vis-large.jpg" alt="Fiber Box Large mit zwei ganzen Lachsen auf Eis" loading="lazy"><span class="vis">Visualisierung</span></figure>
+        <h3>Ganze Fische</h3><p>Large, ca. 26 Liter. Füllreferenz rund 10 kg Fisch, dazu Eis. Außen ca. 597 × 397 × 175 mm.</p>
+        <button class="link" type="button" data-pick="l">Large wählen <svg width="14" height="14"><use href="#i-arrow"/></svg></button></article>
+      <article class="use"><figure><img src="img/vis-seafood.jpg" alt="Fiber Box mit Garnelen, Kaisergranat und Muscheln auf Eis" loading="lazy"><span class="vis">Visualisierung</span></figure>
+        <h3>Meeresfrüchte</h3><p>Medium für Garnelen, Muscheln, Kaisergranat. Die Box hält das Schmelzwasser, eine Saugeinlage ist optional.<sup>1</sup></p>
+        <button class="link" type="button" data-pick="m">Medium wählen <svg width="14" height="14"><use href="#i-arrow"/></svg></button></article>
+    </div>
+    <p class="small muted" style="margin-top:20px">Eigenes Format, Trockenkiste, Nasskiste oder Lochkiste? <a href="#muster">Sprechen Sie uns an.</a></p>
+  </div>
+</section>
+
+<section class="band steel">
+  <div class="wrap">
+    <div class="sec-head"><h2>So kommt die Fiber Box bei Ihnen an</h2>
+      <p class="lead muted">Zum Testen und für kleine Mengen im Karton. Für den laufenden Betrieb lose auf der Palette.</p></div>
+    <div class="units">
+      <article class="unit"><figure><img src="img/vis-kartonset.jpg" alt="Geöffneter Karton mit ineinandergesteckten Fiber Boxen und Deckeln" loading="lazy"><span class="vis">Visualisierung</span></figure>
+        <div><h3>Kartonset</h3><p class="unit-p num">2,13 – 3,38 € <small>je Box Medium</small></p>
+          <ul><li>12 Boxen Medium oder 6 Boxen Large, jeweils mit Deckel</li><li>im Folienbeutel, Karton 61 × 42 × 63 cm, rund 10 kg</li><li>per Paketdienst, ab 6 Kartons auf Palette</li><li>vier Preisstufen, Medium und Large zählen zusammen</li></ul></div></article>
+      <article class="unit"><figure><img src="img/fiber-box-genestet-geliefert.jpg" alt="Paletten mit ineinandergesteckten Fiber Boxen" loading="lazy"></figure>
+        <div><h3>Palettenware</h3><p class="unit-p num">1,79 € <small>je Box Medium · Large 3,85 €</small></p>
+          <ul><li>240 Boxen Medium oder 120 Boxen Large, mit Deckel</li><li>lose ineinandergesteckt, Kunststoffpalette inklusive</li><li>per Spedition, Frachtangebot innerhalb von 48 Stunden</li><li>fester Stückpreis von einer Palette bis zum vollen LKW</li></ul></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="leistung">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Was die Fiber Box leistet, mit Beleg</h2>
+      <p class="lead muted">Die Werte, die Einkauf und Qualitätssicherung abfragen. Jede Zahl mit Prüfbericht oder Testangabe.</p>
+    </div>
+    <div class="perf">
+      <figure>
+        <img src="img/fiber-box-eis.jpg" alt="Scherbeneis wird mit der Schaufel in eine Fiber Box gefüllt" width="900" height="675" loading="lazy">
+        <figcaption class="small muted">Fisch und Eis rein, Deckel drauf, auf die Palette.</figcaption>
+      </figure>
+      <table class="spec">
+        <tr><th>Mindestens 10 Tage</th><td>Form und Funktion bleiben erhalten: in der gekühlten Kette bei 0–2 °C und 90–95 % Luftfeuchte, voll mit Fisch und Eis.<sup>1</sup><small>Praxistest im Kundenbetrieb, Februar 2026. Im Langzeittest bis zu 15 Tage.</small></td></tr>
+        <tr><th>48 kg Auflast</th><td>Auf der untersten Box im Test: vier befüllte Boxen (je 5 kg Fisch, 3 kg Eis) plus zwei Lagen Zusatzgewicht.<sup>6</sup></td></tr>
+        <tr><th>Lebensmittelecht</th><td>Für direkten Lebensmittelkontakt geprüft nach BfR XXXVI und FDA 21 CFR 176.170. Geruchs- und geschmacksneutral nach DIN 10955.<sup>3</sup><small>Prüfbericht AR-26-JR-004078, DAkkS-akkreditiertes Labor</small></td></tr>
+        <tr><th>Ins Altpapier</th><td>Sauber und leer geht die Box in Ihre Altpapiersammlung. 85 % potenzielle Faserstoffausbeute.<sup>2</sup><small>cyclos-HTP, Prüfbericht Nr. 2782-2026-005174</small></td></tr>
+        <tr><th>5.760 je LKW</th><td>Leer ineinandergesteckt: 240 Unterteile Medium je Palette, 5.760 Komplettboxen je LKW. Large: 2.880.<sup>4</sup></td></tr>
+        <tr><th>Passt ins Raster</th><td>Modulraster 400 × 300 mm (Medium) und 600 × 400 mm (Large): für Paletten, Rollcontainer und Regalböden.</td></tr>
+        <tr><th>Verschließen</th><td>Deckel auflegen, mit Klebeband oder Umreifung sichern. Im Praxistest lief die Linie unverändert weiter.</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="band steel">
+  <div class="wrap">
+    <div class="sec-head"><h2>Läuft über Ihre vorhandene Linie</h2>
+      <p class="lead muted">Aufnahmen aus dem Betrieb eines Fischgroßhändlers. Deckel auflegen, Klebeband oder Umreifung, auf die Palette.</p></div>
+    <div class="shots">
+      <figure><img src="img/fiber-box-rollenbahn.jpg" alt="Fiber Boxen mit Frischfisch auf der Rollenbahn" loading="lazy"><figcaption>Über die Förderstrecke</figcaption></figure>
+      <figure><img src="img/fiber-box-ware.jpg" alt="Rotbarschfilets in einer Fiber Box" loading="lazy"><figcaption>Befüllen mit Saugeinlage</figcaption></figure>
+      <figure><img src="img/fiber-box-versand.jpg" alt="Palettierte Fiber Boxen, bereit zum Versand" loading="lazy"><figcaption>Palettiert zum Kunden</figcaption></figure>
+      <figure><img src="img/fiber-box-stapler-1536x864.jpg" alt="Gestapelte Fiber Boxen im Kühllager" loading="lazy"><figcaption>Im Kühllager gestapelt</figcaption></figure>
+    </div>
+    <p style="margin-top:24px"><a class="link" href="#vergleich">Vergleich mit der Styroporkiste ansehen <svg width="14" height="14"><use href="#i-arrow"/></svg></a></p>
+  </div>
+</section>
+
+<section class="band" id="schnell">
+  <div class="wrap">
+    <div class="sec-head"><h2>Schnellbestellung</h2>
+      <p class="lead muted">Alle vier Artikel in einer Liste. Für Nachbestellungen und gemischte Aufträge.</p></div>
+    <div class="quick">
+      <div>
+        <div class="qol" id="qol"></div>
+      </div>
+      <div class="order">
+        <div class="tier" id="tierBox">
+          <div class="tier-head"><span>Preisstufe Kartonsets</span><b id="tierName">Stufe 1</b></div>
+          <div class="tier-track" id="tierTrack"><div><i></i></div><div><i></i></div><div><i></i></div><div><i></i></div></div>
+          <div class="tier-labels" id="tierLabels"><span>1–4</span><span>5–9</span><span>10–191</span><span>ab 192</span></div>
+          <div id="nudges"></div>
+        </div>
+        <div class="sum" id="orderSum"></div>
+        <div class="order-actions">
+          <a class="btn btn-primary btn-block" href="#warenkorb" id="toCart">Zum Warenkorb <svg width="16" height="16"><use href="#i-arrow"/></svg></a>
+          <div class="order-links"><button class="link" id="shareCart">Als Link teilen</button></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band steel" id="daten">
+  <div class="wrap">
+    <div class="sec-head"><h2>Daten, Lieferung und Downloads</h2></div>
+    <div class="tabs" style="margin-top:0">
+        <div class="tablist" role="tablist">
+          <button role="tab" aria-selected="true" data-tab="daten">Technische Daten</button>
+          <button role="tab" aria-selected="false" data-tab="lieferung">Lieferung und Zahlung</button>
+          <button role="tab" aria-selected="false" data-tab="fracht">Fracht voller LKW</button>
+          <button role="tab" aria-selected="false" data-tab="docs">Downloads</button>
+        </div>
+        <div class="tabpanel" data-panel="daten">
+<figure class="dims"><svg viewBox="0 0 900 250" role="img" aria-label="Maßzeichnung Fiber Box Medium und Large, Außenmaße mit Deckel">
+<g transform="translate(10,20)"><rect class="bx" width="158" height="118" rx="10"/><rect class="in" x="9" y="9" width="140" height="100" rx="6"/><text class="nm" x="79" y="64" text-anchor="middle">Medium</text><path class="dm" d="M0 134H158M0 129v10M158 129v10"/><text class="dt" x="79" y="154" text-anchor="middle">ca. 395 mm</text><path class="dm" d="M174 0V118M169 0h10M169 118h10"/><text class="dt" x="184" y="63">ca. 295 mm</text></g>
+<g transform="translate(280,20)"><rect class="bx" width="239" height="159" rx="10"/><rect class="in" x="9" y="9" width="221" height="141" rx="6"/><text class="nm" x="119" y="84" text-anchor="middle">Large</text><path class="dm" d="M0 175H239M0 170v10M239 170v10"/><text class="dt" x="119" y="195" text-anchor="middle">ca. 597 mm</text><path class="dm" d="M255 0V159M250 0h10M250 159h10"/><text class="dt" x="265" y="83">ca. 397 mm</text></g>
+<g transform="translate(640,20)"><rect class="bx" width="240" height="160" rx="10"/><rect class="md" x="5" y="5" width="113" height="150" rx="7"/><rect class="md" x="122" y="5" width="113" height="150" rx="7"/><text class="nm" x="61" y="85" text-anchor="middle">M</text><text class="nm" x="178" y="85" text-anchor="middle">M</text><text class="dt" x="120" y="196" text-anchor="middle">2 × Medium = Fläche 1 × Large</text></g>
+</svg><figcaption>Draufsicht, Außenmaße mit Deckel. Höhe beider Formate ca. 175 mm. Modulraster 400 × 300 und 600 × 400 mm. Innenmaße nennen wir auf Anfrage.</figcaption></figure>
+          <div class="table-x"><table class="data">
+            <thead><tr><th></th><th>Medium</th><th>Large</th></tr></thead>
+            <tbody>
+              <tr><th>Füllreferenz</th><td>rund 5 kg Fisch, dazu Eis</td><td>rund 10 kg Fisch, dazu Eis</td></tr>
+              <tr><th>Volumen</th><td>ca. 11 Liter</td><td>ca. 26 Liter</td></tr>
+              <tr><th>Außenmaß mit Deckel</th><td>ca. 395 × 295 × 175 mm</td><td>ca. 597 × 397 × 175 mm</td></tr>
+              <tr><th>Modulraster</th><td>400 × 300 mm</td><td>600 × 400 mm</td></tr>
+              <tr><th>Gewicht Unterteil / Deckel</th><td>ca. 500 g / 220 g</td><td>ca. 950 g / 480 g</td></tr>
+              <tr><th>Art.-Nr. Unterteil / Deckel</th><td class="mono">FPC-10705 / FPC-10706</td><td class="mono">FPC-10707 / FPC-10708</td></tr>
+              <tr><th>GTIN Unterteil</th><td class="mono">4262443850079</td><td class="mono">4262443850109</td></tr>
+              <tr><th>GTIN Deckel</th><td class="mono">4262443850086</td><td class="mono">4262443850093</td></tr>
+              <tr><th>Kartonset</th><td>12 Komplettboxen, 61 × 42 × 63 cm, ca. 9,5 kg</td><td>6 Komplettboxen, 61 × 42 × 63 cm, ca. 10 kg</td></tr>
+              <tr><th>Palettenware</th><td>240 Unterteile je Palette (ca. 125 kg), 720 Deckel je Palette</td><td>120 Unterteile je Palette (ca. 121 kg), 360 Deckel je Palette</td></tr>
+              <tr><th>Voller LKW, 32 Paletten</th><td>5.760 Komplettboxen</td><td>2.880 Komplettboxen</td></tr>
+              <tr><th>40-Fuß-Container</th><td>4.320 Komplettboxen</td><td>2.160 Komplettboxen</td></tr>
+              <tr><th>Material</th><td colspan="2">Faserguss aus Papierfrischfaser und Industriehanf, auf Wunsch FSC®-zertifiziert</td></tr>
+              <tr><th>Lagerfähigkeit</th><td colspan="2">unbenutzt 12 Monate, trocken</td></tr>
+              <tr><th>Zolltarifnummer</th><td colspan="2"><span class="mono">4823 70 90</span> (KN), Ursprung Deutschland</td></tr>
+            </tbody></table></div>
+        </div>
+        <div class="tabpanel" data-panel="lieferung" hidden>
+          <div class="table-x"><table class="data"><tbody>
+            <tr><th>Verfügbarkeit</th><td>ab Lager, Versand in der Regel innerhalb von 5 Werktagen. Große Mengen nach Termin.</td></tr>
+            <tr><th>Kartonsets</th><td>als Paket oder ab 6 Kartonsets auf Palette. Versandkosten sehen Sie vor dem Kauf.</td></tr>
+            <tr><th>Palettenware und LKW</th><td>Frachtangebot innerhalb von 48 Stunden (werktags). Sie bestätigen, bevor es verbindlich wird.</td></tr>
+            <tr><th>Abholung</th><td>ab Werk: PAPACKS Gigafactory 1+2, An den Pappeln 2, 99310 Arnstadt, Mo–Fr 7–14 Uhr nach Termin</td></tr>
+            <tr><th>Zahlung Deutschland</th><td>Rechnung, 14 Tage netto nach Bonitätsprüfung</td></tr>
+            <tr><th>Zahlung Ausland</th><td>Vorkasse vor Lieferung</td></tr>
+            <tr><th>Preisbasis</th><td>netto ab Werk Arnstadt (EXW, Incoterms® 2020), zuzüglich Fracht und Mehrwertsteuer</td></tr>
+          </tbody></table></div>
+        </div>
+        <div class="tabpanel" data-panel="fracht" hidden>
+          <p class="small muted" style="margin-bottom:12px">Tagespreise netto für einen vollen LKW (32 Paletten) ab Werk Arnstadt. Je Box gerechnet für Medium (5.760 Boxen).</p>
+          <div class="table-x"><table class="data"><thead><tr><th>Ziel</th><th class="n">LKW</th><th class="n">je Box Medium</th></tr></thead><tbody id="freightBody"></tbody></table></div>
+        </div>
+        <div class="tabpanel" data-panel="docs" hidden>
+          <ul class="doclist">
+            <li><span>Produktdatenblatt Medium</span><span class="tag">PDF · Rev. 6</span></li>
+            <li><span>Produktdatenblatt Large</span><span class="tag">PDF · Rev. 6</span></li>
+            <li><span>Prüfbericht Lebensmittelkontakt</span><span class="tag">PDF</span></li>
+            <li><span>Zertifikat Recyclingfähigkeit</span><span class="tag">PDF</span></li>
+            <li><span>Preisliste Oktober 2026</span><span class="tag">PDF</span></li>
+          </ul>
+        </div>
+    </div>
+  </div>
+</section>
+<section class="band sampleband">
+  <div class="wrap">
+    <div class="sample">
+      <img src="img/fiber-box-groessen.jpg" alt="Fiber Box Large und Medium mit Deckel" loading="lazy">
+      <div><h2>Erst testen, dann bestellen</h2>
+        <p>Je eine Fiber Box Medium und Large mit Deckel, kostenlos innerhalb der EU. Befüllen Sie sie mit Ihrer Ware und Ihrem Eis.</p></div>
+      <a class="btn btn-dark" href="#muster">Muster anfordern <svg width="16" height="16"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- ============ WARENKORB ============ -->
+<div data-view="warenkorb" hidden>
+<div class="wrap page">
+  <h1>Warenkorb</h1>
+  <div id="cartEmpty" class="empty" hidden>
+    <p class="lead muted">Ihr Warenkorb ist leer. Starten Sie mit einem Kartonset oder testen Sie zuerst die kostenlosen Muster.</p>
+    <div class="hero-cta"><a class="btn btn-primary" href="#bestellen">Fiber Box bestellen</a><a class="btn btn-line" href="#muster">Muster anfordern</a></div>
+  </div>
+  <div class="cols" id="cartFull">
+    <div>
+      <div id="cartItems"></div>
+      <div id="cartNudges" style="margin-top:8px"></div>
+      <div class="grid2" style="margin-top:24px">
+        <div class="field"><label for="poNumber">Ihre Bestellnummer <span class="muted" style="font-weight:400">(optional)</span></label><input id="poNumber" placeholder="z. B. PO-2026-0412"><span class="hint">Erscheint auf Auftragsbestätigung und Rechnung.</span></div>
+        <div class="field"><label for="cartNote">Hinweis zur Lieferung <span class="muted" style="font-weight:400">(optional)</span></label><input id="cartNote" placeholder="z. B. Rampe 3, Anlieferung bis 12 Uhr"></div>
+      </div>
+    </div>
+    <aside class="aside">
+      <div class="panel">
+        <h3 style="margin-bottom:16px">Übersicht</h3>
+        <div class="sum" id="cartSum"></div>
+        <div class="order-actions" style="margin-top:20px">
+          <a class="btn btn-primary btn-block" href="#kasse">Zur Kasse <svg width="16" height="16"><use href="#i-arrow"/></svg></a>
+          <button class="btn btn-line btn-block" id="quoteBtn">Als Angebot für Kollegen teilen</button>
+        </div>
+        <p class="tiny muted" style="margin-top:12px">Der Link enthält Ihre Mengen. Kolleginnen und Kollegen öffnen denselben Warenkorb ohne Konto.</p>
+      </div>
+      <div class="panel steel small">Lieber zuerst testen? <a href="#muster">Muster kostenlos anfordern</a> oder eine Palette als <a href="#muster">Pilot auf Ihrer Route</a>.</div>
+    </aside>
+  </div>
+</div>
+</div>
+
+<!-- ============ KASSE ============ -->
+<div data-view="kasse" hidden>
+<div class="wrap page">
+  <ol class="steps"><li class="done" data-n="1">Warenkorb</li><li class="on" data-n="2">Firma und Lieferung</li><li data-n="3">Bestätigung</li></ol>
+  <h1 style="margin-top:16px">Kasse</h1>
+  <p class="muted">Schon Kunde? <a href="#konto">Im Firmenkonto</a> sind Ihre Adressen und Konditionen hinterlegt.</p>
+  <form class="cols" id="checkoutForm" novalidate>
+    <div class="panel">
+      <fieldset class="fs"><legend>Firma</legend>
+        <div class="grid2">
+          <div class="field" data-req><label for="coName">Firmenname</label><input id="coName" autocomplete="organization"><span class="msg">Bitte tragen Sie den Firmennamen ein.</span></div>
+          <div class="field" data-vat><label for="coVat">USt-IdNr.</label><input id="coVat" placeholder="DE123456789" autocapitalize="characters"><span class="hint">Wir prüfen sie beim Absenden. So stellen wir sicher, dass nur Unternehmen bestellen.</span><span class="msg">Die USt-IdNr. hat nicht das erwartete Format, z. B. DE123456789.</span></div>
+        </div>
+        <div class="grid2">
+          <div class="field" data-req><label for="coPerson">Ansprechperson</label><input id="coPerson" autocomplete="name"><span class="msg">Bitte nennen Sie eine Ansprechperson.</span></div>
+          <div class="field" data-mail><label for="coMail">E-Mail für Auftragsbestätigung</label><input id="coMail" type="email" autocomplete="email"><span class="msg">Bitte prüfen Sie die E-Mail-Adresse.</span></div>
+        </div>
+        <div class="grid2">
+          <div class="field"><label for="coPhone">Telefon für Rückfragen und Avis</label><input id="coPhone" type="tel" autocomplete="tel"></div>
+          <div class="field"><label for="coInvMail">E-Mail für Rechnungen <span class="muted" style="font-weight:400">(optional)</span></label><input id="coInvMail" type="email" placeholder="buchhaltung@…"><span class="hint">Für E-Rechnung (XRechnung / ZUGFeRD).</span></div>
+        </div>
+      </fieldset>
+      <fieldset class="fs"><legend>Lieferadresse</legend>
+        <div class="field" data-req><label for="adStreet">Straße und Hausnummer</label><input id="adStreet" autocomplete="street-address"><span class="msg">Bitte tragen Sie die Straße ein.</span></div>
+        <div class="grid3">
+          <div class="field" data-req><label for="adZip">PLZ</label><input id="adZip" autocomplete="postal-code" inputmode="numeric"><span class="msg">Bitte tragen Sie die PLZ ein.</span></div>
+          <div class="field" data-req><label for="adCity">Ort</label><input id="adCity" autocomplete="address-level2"><span class="msg">Bitte tragen Sie den Ort ein.</span></div>
+        </div>
+        <div class="grid2">
+          <div class="field"><label for="adCountry">Land</label><select id="adCountry"></select></div>
+          <div class="field"><label for="adDate">Wunschtermin <span class="muted" style="font-weight:400">(optional)</span></label><input id="adDate" type="date"></div>
+        </div>
+        <label class="check"><input type="checkbox" id="adLift"><span>Entladung ohne Rampe: bitte LKW mit Hebebühne <span class="muted">(nur bei Palettenlieferung)</span></span></label>
+      </fieldset>
+      <fieldset class="fs"><legend>Zahlung</legend>
+        <div id="payOpts" class="stack"></div>
+      </fieldset>
+      <fieldset class="fs"><legend>Abschluss</legend>
+        <label class="check"><input type="checkbox" id="okB2B"><span>Ich bestelle als Unternehmen im Sinne von § 14 BGB und akzeptiere die AGB sowie die Verkaufs- und Lieferbedingungen.</span></label>
+        <div class="notice warn" id="formErr" hidden>Bitte prüfen Sie die markierten Felder und bestätigen Sie die Bedingungen.</div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+          <button class="btn btn-primary" type="submit" id="submitBtn">Zahlungspflichtig bestellen</button>
+          <button class="link" type="button" id="fillDemo">Beispieldaten einfüllen</button>
+        </div>
+        <p class="tiny muted">Prototyp: Beim Absenden wird nichts übertragen. Sie sehen nur die Bestätigungsseite.</p>
+      </fieldset>
+    </div>
+    <aside class="aside">
+      <div class="panel">
+        <h3 style="margin-bottom:16px">Ihre Bestellung</h3>
+        <ul class="minilist" id="coItems"></ul>
+        <div class="sum" id="coSum"></div>
+      </div>
+      <div class="panel steel small" id="coHint"></div>
+    </aside>
+  </form>
+</div>
+</div>
+
+<!-- ============ DANKE ============ -->
+<div data-view="danke" hidden>
+<div class="wrap page"><div class="done">
+  <div class="tick"><svg width="28" height="28"><use href="#i-check"/></svg></div>
+  <h1 id="doneTitle">Bestellung eingegangen</h1>
+  <p class="lead muted" id="doneLead" style="margin-top:12px"></p>
+  <div class="panel" style="margin-top:28px"><dl class="kv" id="doneKv"></dl></div>
+  <div class="panel steel" style="margin-top:16px">
+    <h4>So geht es weiter</h4>
+    <ol id="doneSteps" style="margin:10px 0 0;padding-left:20px;display:grid;gap:6px;font-size:15px"></ol>
+  </div>
+  <div class="hero-cta" style="margin-top:24px"><a class="btn btn-dark" href="#konto">Zum Firmenkonto</a><a class="btn btn-line" href="#start">Zur Startseite</a></div>
+</div></div>
+</div>
+
+<!-- ============ MUSTER ============ -->
+<div data-view="muster" hidden>
+<div class="wrap page">
+  <h1>Muster und Pilot</h1>
+  <p class="lead muted">Zwei Wege, die Fiber Box in Ihrer Kette zu prüfen, bevor Sie Menge bestellen.</p>
+  <div class="cols">
+    <form class="panel" id="sampleForm" novalidate>
+      <fieldset class="fs"><legend>Was möchten Sie testen?</legend>
+        <label class="opt"><input type="radio" name="sKind" value="muster" checked><span><b>Musterpaket</b><span>Je eine Fiber Box Medium und Large mit Deckel. Per Paket, Versand in der Regel innerhalb von 5 Werktagen.</span></span><b class="num">0 €</b></label>
+        <label class="opt"><input type="radio" name="sKind" value="pilot"><span><b>Pilot auf Ihrer Route</b><span>Eine Palette durch Ihren kompletten Prozess, mit definierten Prüfpunkten. Wir melden uns innerhalb von 48 Stunden mit einem Vorschlag.</span></span><b class="small muted">Angebot</b></label>
+      </fieldset>
+      <fieldset class="fs"><legend>Wohin?</legend>
+        <div class="grid2">
+          <div class="field" data-req><label for="sCo">Firma</label><input id="sCo" autocomplete="organization"><span class="msg">Bitte tragen Sie die Firma ein.</span></div>
+          <div class="field" data-req><label for="sName">Ansprechperson</label><input id="sName" autocomplete="name"><span class="msg">Bitte nennen Sie eine Ansprechperson.</span></div>
+        </div>
+        <div class="grid2">
+          <div class="field" data-mail><label for="sMail">E-Mail</label><input id="sMail" type="email" autocomplete="email"><span class="msg">Bitte prüfen Sie die E-Mail-Adresse.</span></div>
+          <div class="field"><label for="sPhone">Telefon <span class="muted" style="font-weight:400">(optional)</span></label><input id="sPhone" type="tel"></div>
+        </div>
+        <div class="field" data-req><label for="sAddr">Lieferadresse</label><input id="sAddr" placeholder="Straße, PLZ, Ort, Land" autocomplete="street-address"><span class="msg">Bitte tragen Sie die Lieferadresse ein.</span></div>
+        <div class="field"><label for="sVol">Was packen Sie, und wie viel pro Woche? <span class="muted" style="font-weight:400">(optional)</span></label><input id="sVol" placeholder="z. B. Lachsfilet, rund 800 kg je Woche"><span class="hint">Damit empfehlen wir Ihnen das passende Format.</span></div>
+        <div class="notice warn" id="sErr" hidden>Bitte prüfen Sie die markierten Felder.</div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center"><button class="btn btn-primary" type="submit" id="sSubmit">Muster kostenlos anfordern</button><button class="link" type="button" id="sDemo">Beispieldaten einfüllen</button></div>
+      </fieldset>
+    </form>
+    <aside class="aside">
+      <figure style="margin:0"><img src="img/fiber-box-groessen.jpg" alt="Fiber Box Large und Medium nebeneinander" style="border-radius:var(--r-lg)" loading="lazy"><figcaption class="small muted" style="margin-top:8px">Large (links) und Medium, jeweils Unterteil mit Deckel.</figcaption></figure>
+      <div class="panel steel small"><b style="color:var(--carbon)">Was Sie mit dem Muster prüfen können</b>
+        <ul style="margin:8px 0 0;padding-left:18px;display:grid;gap:4px"><li>Passt Ihre Ware mit Eis hinein?</li><li>Läuft die Box über Ihre Förderstrecke?</li><li>Hält Ihr Klebeband oder Ihre Umreifung?</li><li>Stapelt sie in Ihrem Kühlraum?</li></ul></div>
+    </aside>
+  </div>
+</div>
+</div>
+
+<!-- ============ KONTO ============ -->
+<div data-view="konto" hidden>
+<div class="wrap page">
+  <span class="badge grey">Beispielkonto zur Ansicht</span>
+  <h1 style="margin-top:12px">Guten Tag, Nordkai Fischhandel</h1>
+  <p class="muted">Kundennummer K-10482 · Zahlungsziel 14 Tage netto · 2 Lieferadressen · 3 Nutzer</p>
+  <div class="acct">
+    <div class="stack">
+      <div class="panel" style="background:var(--green-tint);border-color:transparent">
+        <div class="reorder">
+          <div><h3>Letzte Bestellung wiederholen</h3>
+            <p style="margin-top:6px">20 Kartonsets Medium, 4 Kartonsets Large · bestellt am 14.11.2026 · nach Bremerhaven</p></div>
+          <button class="btn btn-dark" id="reorderBtn">Erneut bestellen</button>
+        </div>
+      </div>
+      <div class="panel">
+        <h3 style="margin-bottom:12px">Bestellungen</h3>
+        <div class="table-x"><table class="data">
+          <thead><tr><th>Nr.</th><th>Datum</th><th>Inhalt</th><th>Status</th><th class="n">Netto</th><th></th></tr></thead>
+          <tbody id="histBody"></tbody>
+        </table></div>
+      </div>
+    </div>
+    <div class="stack">
+      <div class="panel"><h3 style="margin-bottom:12px">Rechnungen</h3>
+        <ul class="doclist"><li><span>RE-2026-11873 · 14.11.2026</span><span class="badge">bezahlt</span></li><li><span>RE-2026-10211 · 02.10.2026</span><span class="badge">bezahlt</span></li><li><span>RE-2026-08954 · 28.08.2026</span><span class="badge">bezahlt</span></li></ul></div>
+      <div class="panel"><h3 style="margin-bottom:12px">Lieferadressen</h3>
+        <ul class="doclist"><li><span>Werk Bremerhaven, Am Fischkai 12</span><span class="tag">Standard</span></li><li><span>Lager Hamburg, Große Elbstraße 140</span><span class="tag">Rampe</span></li></ul></div>
+      <div class="panel"><h3 style="margin-bottom:12px">Nutzer und Freigaben</h3>
+        <ul class="doclist"><li><span>Einkauf · darf bestellen bis 2.500 €</span><span class="tag">2 Nutzer</span></li><li><span>Geschäftsführung · gibt größere Bestellungen frei</span><span class="tag">1 Nutzer</span></li></ul></div>
+    </div>
+  </div>
+</div>
+</div>
+
+
+</main>
+
+<div class="wrap"><div class="notes" id="fussnoten">
+  <p><sup>1</sup> Interner Praxistest im Kundenbetrieb, Februar 2026: mindestens 10 Tage in Form und Funktion in der Frischfisch-Kühlkette bei 0–2 °C und 90–95 % Luftfeuchte, voll befüllt mit Fisch und Eis, mehrfach umpalettiert, per Hubwagen bewegt, dazu ein realer LKW-Transport. Interner Langzeittest über 15 Tage ohne betriebliche Beanspruchung.</p>
+  <p><sup>2</sup> cyclos-HTP, Prüfbericht Nr. 2782-2026-005174: 85 % potenzielle Faserstoffausbeute, Fraktion PAP 21, geprüft nach EN 13430 und ISO 14021. Gilt für Box und Deckel unbedruckt, ohne Etikett, ohne weiteres Verschlusssystem.</p>
+  <p><sup>3</sup> Prüfbericht AR-26-JR-004078, DAkkS-akkreditiertes Prüflabor nach DIN EN ISO/IEC 17025: Sensorik nach DIN 10955, BfR-Empfehlung XXXVI, FDA 21 CFR 176.170.</p>
+  <p><sup>4</sup> Voller LKW: 24 Paletten Unterteile + 8 Paletten Deckel. Frachtkosten sind Tagespreise netto ab Werk Arnstadt, Preisliste Oktober 2026.</p>
+  <p><sup>5</sup> Verordnung (EU) 2025/40 (PPWR), gilt seit 12.08.2026. Art. 6: Recyclingfähigkeit ab 1.1.2030 bzw. 24 Monate nach den delegierten Rechtsakten. Art. 29: Wiederverwendungspflichten ab 1.1.2030, Ausnahmen in Abs. 4.</p>
+  <p><sup>6</sup> Interner Praxistest im Kundenbetrieb, Februar 2026.</p>
+  <p><sup>7</sup> Nach Bonitätsprüfung. Außerhalb Deutschlands Vorkasse.</p>
+  <p><sup>8</sup> Preis: Stichprobe vom 05.12.2026, eine Styroporkiste 11,1 Liter mit Deckel in einem deutschen Onlineshop, netto. Entsorgung: allgemeine Einordnung, die Wege unterscheiden sich je Region und Entsorger.</p>
+  <p><sup>9</sup> Laudatio des FischMagazins zum Seafood Star 2027, 3. November 2026, Fischwirtschafts-Gipfel Hamburg.</p>
+</div></div>
+
+<footer class="foot dark">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><img src="img/papacks-logo-neg.svg" alt="PAPACKS" width="153" height="28">
+        <p style="max-width:34ch">Faserguss-Verpackungen aus industrieller Serie. Direkt vom Hersteller.</p></div>
+      <div><h4>Shop</h4><ul><li><a href="#bestellen">Fiber Box bestellen</a></li><li><a href="#muster">Muster und Pilot</a></li><li><a href="#konto">Firmenkonto</a></li><li><a href="#warenkorb">Warenkorb</a></li></ul></div>
+      <div><h4>Wissen</h4><ul><li><a href="#leistung">Leistung mit Beleg</a></li><li><a href="#vergleich">Vergleich mit Styropor</a></li><li><a href="#nachweise">Nachweise</a></li></ul></div>
+      <div><h4>Kontakt Fiber Box</h4><ul><li><a href="tel:+4922130200147">+49 221 30200147</a></li><li><a href="mailto:box@papacks.com">box@papacks.com</a></li><li>Antwort werktags in 48 Stunden</li></ul></div>
+    </div>
+    <p class="legal"><b>Entwurf, kein Live-Shop.</b> Bestellungen und Anfragen werden nicht übertragen. Preise und Versand sind Beispiele.</p>
+    <p class="legal">PAPACKS Sales GmbH · Von-Hünefeld-Str. 1 · 50829 Köln · Geschäftsführer: Tahsin Dag · Amtsgericht Köln HRB 81380 · USt-IdNr. DE 296446531<br>Angebot ausschließlich für gewerbliche Abnehmer. Alle Preise netto ab Werk Arnstadt (EXW, Incoterms® 2020), zuzüglich Fracht und gesetzlicher Mehrwertsteuer. PAPACKS® ist eine eingetragene Marke. Dies ist ein Prototyp, kein Angebot.</p>
+  </div>
+</footer>
+
+<div class="mobilebar" id="mobileBar"><div class="mb-sum"><span id="mbLine">Fiber Box</span><b id="mbTotal">0,00 €</b></div><div class="mb-act"><a class="btn btn-line btn-sm" href="#warenkorb" id="mbCart" hidden>Warenkorb</a><button class="btn btn-primary" type="button" id="mbAdd">In den Warenkorb</button></div></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="shop.js"></script>
+</body>
+</html>
