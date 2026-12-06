@@ -610,3 +610,9 @@ section[id],div[id="fussnoten"]{scroll-margin-top:88px}
 .cviz-leg{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
 #histBody td.n button{margin-left:12px}
 @media (max-width:820px){.dims{overflow-x:auto;padding:14px}.dims svg{min-width:660px}}
+
+/* 06.12.2026: nur noch „Sie passt, wenn“ (Swen) */
+.fit.one{grid-template-columns:minmax(0,1fr)}
+.fit.one .yes{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,3vw,40px);align-items:center}
+.fit.one .fit-img{margin:0;aspect-ratio:3/2}
+@media (max-width:900px){.fit.one .yes{grid-template-columns:minmax(0,1fr)}}
