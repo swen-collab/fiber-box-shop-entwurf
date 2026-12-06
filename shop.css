@@ -616,3 +616,12 @@ section[id],div[id="fussnoten"]{scroll-margin-top:88px}
 .fit.one .yes{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,3vw,40px);align-items:center}
 .fit.one .fit-img{margin:0;aspect-ratio:3/2}
 @media (max-width:900px){.fit.one .yes{grid-template-columns:minmax(0,1fr)}}
+
+/* 06.12.2026: Preisbereich neu (Swen): zwei Zahlen nebeneinander statt einer Riesenzahl */
+.pricebox .pb-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);margin-bottom:6px;padding-bottom:14px;border-bottom:1px solid var(--border)}
+.pricebox .pb-head>div{display:grid;gap:4px;align-content:start;min-width:0}
+.pricebox .pb-head>div+div{padding-left:clamp(12px,1.6vw,20px);border-left:1px solid var(--border)}
+.pricebox .pb-l{font:600 13.5px/1.3 var(--body);color:var(--muted)}
+.pricebox .pb-v{font:600 clamp(26px,2.5vw,32px)/1.05 var(--display);color:var(--carbon);font-variant-numeric:tabular-nums lining-nums;white-space:nowrap;letter-spacing:-.01em}
+.pricebox .pb-s{font:400 13px/1.35 var(--body);color:var(--muted)}
+@media (max-width:380px){.pricebox .pb-v{font-size:24px}}

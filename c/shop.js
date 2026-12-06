@@ -185,10 +185,12 @@
       th = '<div class="chips">' + CONFIG.tiers.map(function (tr, i) { return '<button type="button" data-cfg-tier="' + i + '"' + (i === ti ? ' aria-current="true"' : '') + '><b>' + eur(p.prices[i] / p.boxes) + '</b>' + (tr.max === Infinity ? "ab " + tr.min : tr.min + "–" + tr.max) + ' Sets</button>'; }).join("") + '</div><p class="chips-note">Preis je Box nach Zahl der Kartonsets im Auftrag. Medium und Large zählen zusammen' + (inCart ? ", " + inCart + " Set" + (inCart > 1 ? "s liegen" : " liegt") + " schon auf dem Zettel" : "") + '.</p>';
     } else th = '<p class="chips-note">Fester Stückpreis ab der ersten Palette, Kunststoffpalette inklusive. Ab 24 Paletten ist ein LKW voll (24 Paletten Unterteile, 8 Paletten Deckel).</p>';
     $("#cfgTiers").innerHTML = th;
-    var h = '<div class="big">' + pr(unit / p.boxes) + '<span>€ je Box mit Deckel, netto</span></div>';
+    var boxesN = int(q * p.boxes), shipC = (!lic && u === "set") ? Math.max(0, shipping(c).cost - shipping(state.cart).cost) : null;
+    var h = '<div class="pb-head"><div><span class="pb-l">Preis je Box</span><b class="pb-v num">' + eur(unit / p.boxes) + '</b><span class="pb-s">mit Deckel, netto</span></div>' +
+      '<div><span class="pb-l">' + (shipC === null ? 'Ware zusammen' : 'Zusammen mit Versand') + '</span><b class="pb-v num">' + eur(line + (shipC || 0)) + '</b><span class="pb-s">' + boxesN + ' Boxen, netto' + (shipC === null && !lic ? ', zuzüglich Fracht' : '') + '</span></div></div>';
     h += '<div class="row"><span>' + q + ' × ' + p.name + '</span><span>' + eur(line) + '</span></div>';
     if (lic) h += '<div class="row"><span>Lieferung USA / Kanada</span><span>über Lizenzpartner RENW</span></div>';
-    else if (u === "set") h += '<div class="row"><span>Versand nach ' + countryInfo(state.country)[1] + '</span><span>' + eur(Math.max(0, shipping(c).cost - shipping(state.cart).cost)) + '</span></div>';
+    else if (u === "set") h += '<div class="row"><span>Versand nach ' + countryInfo(state.country)[1] + '</span><span>' + eur(shipC) + '</span></div>';
     else h += '<div class="row"><span>Fracht per Spedition</span><span>Angebot in 48 Stunden</span></div>';
     if (u === "set") {
       var palCost = pp.boxPrice * pp.boxes, need = ti < 3 ? CONFIG.tiers[ti + 1].min - sets(c) : 99;
